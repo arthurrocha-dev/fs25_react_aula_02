@@ -21,7 +21,12 @@ function App() {
   return (
     <div className="">
       {posts.map((post) => (
-        <Card key={post.id} title={post.title} body={post.body} />
+        <Card
+          key={post.id}
+          title={post.title}
+          body={post.body}
+          userId={post.userId}
+        />
       ))}
     </div>
   );
